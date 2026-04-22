@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: garden-cafe-novoli
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: CALLMEBOT_APIKEY
+        sync: false

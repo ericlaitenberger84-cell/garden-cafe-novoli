@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Garden Café — Lounge Bar · Food · Aperitivo · Novoli (Lecce)</title>
+<meta name="description" content="Garden Café a Novoli, Puglia. Lounge bar, food, aperitivo. Cocktail, vini, piadine e puccia nel giardino tra le palme." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">
+      <span class="nav__logo-mark">G</span>
+      <span class="nav__logo-text">
+        <strong>Garden</strong><em>café</em>
+      </span>
+    </a>
+
+    <nav class="nav__links">
+      <a href="#about" data-i18n="nav.about">Il Locale</a>
+      <a href="#sala" data-i18n="nav.sala">La Sala</a>
+      <a href="#garden" data-i18n="nav.garden">Giardino</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#drinks" data-i18n="nav.drinks">Drinks</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav.contact">Contatti</a>
+    </nav>
+
+    <div class="nav__lang">
+      <button data-lang="it" class="is-active">IT</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="fr">FR</button>
+    </div>
+
+    <button class="nav__toggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero__bg" style="background-image:url('images/garden.jpg')"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow" data-i18n="hero.eyebrow">Novoli · Puglia</p>
+    <h1 class="hero__title">
+      <span class="hero__script">Garden</span>
+      <span class="hero__main">Rooftop</span>
+    </h1>
+    <p class="hero__tagline" data-i18n="hero.tagline">Lounge bar · Food · Aperitivo</p>
+    <div class="hero__cta">
+      <a href="#menu" class="btn btn--primary" data-i18n="hero.cta1">Scopri il menu</a>
+      <a href="#contact" class="btn btn--ghost" data-i18n="hero.cta2">Prenota un tavolo</a>
+    </div>
+  </div>
+  <div class="hero__scroll">
+    <span data-i18n="hero.scroll">scorri</span>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="about section">
+  <div class="container grid-2">
+    <div class="about__img">
+      <img src="images/interior.jpg" alt="Garden Café interior" />
+    </div>
+    <div class="about__text">
+      <p class="eyebrow" data-i18n="about.eyebrow">Il Locale</p>
+      <h2 class="h2" data-i18n="about.title">Un angolo di Puglia<br/>tra palme e profumi</h2>
+      <p data-i18n="about.p1">Nel cuore di Novoli, il Garden Café è il punto d'incontro per la colazione, la pausa pranzo e l'aperitivo. Bancone elegante, distillati selezionati, pasticceria fresca ogni mattina e un giardino tra le palme che profuma di Salento.</p>
+      <p data-i18n="about.p2">Dalla mattina fino a sera tardi, tra un caffè, una puccia salentina e un cocktail firmato dal nostro bartender.</p>
+      <ul class="about__tags">
+        <li data-i18n="about.tag1">Caffetteria</li>
+        <li data-i18n="about.tag2">Cucina veloce</li>
+        <li data-i18n="about.tag3">Aperitivo</li>
+        <li data-i18n="about.tag4">Cocktail bar</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SALA ============ -->
+<section id="sala" class="sala section section--dark">
+  <div class="container grid-2">
+    <div class="about__img">
+      <img src="images/lounge.jpg" alt="Garden Café sala interna" />
+    </div>
+    <div class="about__text">
+      <p class="eyebrow" data-i18n="sala.eyebrow">La Sala</p>
+      <h2 class="h2" data-i18n="sala.title">Eleganza<br/>dietro al vetro</h2>
+      <p data-i18n="sala.p1">Una sala luminosa, separé floreali in metallo e grandi vetrate che lasciano entrare la luce del Salento. Lo spazio ideale per un pranzo di lavoro, un aperitivo tranquillo o una cena tra amici.</p>
+      <p data-i18n="sala.p2">Raffinatezza, comfort e un'atmosfera che invita a prendersi il proprio tempo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GARDEN ============ -->
+<section id="garden" class="garden section">
+  <div class="container grid-2 grid-2--reverse">
+    <div class="about__text">
+      <p class="eyebrow" data-i18n="garden.eyebrow">Il Giardino</p>
+      <h2 class="h2" data-i18n="garden.title">Sotto le palme,<br/>il tempo rallenta</h2>
+      <p data-i18n="garden.p1">Divani lounge, ombrelloni, una fontana di pietra e il fruscio delle palme: il nostro giardino è il modo migliore di vivere l'aperitivo salentino, lontano dal caos.</p>
+      <p data-i18n="garden.p2">Perfetto per un pranzo veloce al sole, un caffè pomeridiano o un cocktail al tramonto.</p>
+    </div>
+    <div class="garden__imgs">
+      <img src="images/garden.jpg" alt="Giardino con palme e fontana" />
+      <img src="images/garden-door.jpg" alt="Vista sul giardino dal locale" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOD MENU ============ -->
+<section id="menu" class="menu section section--dark">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow" data-i18n="menu.eyebrow">La Carta</p>
+      <h2 class="h2" data-i18n="menu.title">Food</h2>
+      <p class="section__sub" data-i18n="menu.sub">Piadine, puccia salentina, baguette e sandwich special grill. Tutto servito con il sapore della tradizione del Salento.</p>
+    </header>
+
+    <div class="menu__grid">
+      <!-- PIADINE -->
+      <div class="menu__col">
+        <h3 class="menu__title">Piadine <span data-i18n="menu.special">special grill</span></h3>
+        <ul class="menu__list">
+          <li><span class="dish">Piadina 01</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Hamburger 150g, svizzero, salsa rosa, pomodoro, rughetta</p></li>
+          <li><span class="dish">Piadina 02</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Tagliata di pollo, sottiletta, rughetta, salsa rosa</p></li>
+          <li><span class="dish">Piadina 03</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Cotoletta, salsa rosa, insalata, sottiletta</p></li>
+        </ul>
+      </div>
+
+      <!-- SALTIMBOCCA -->
+      <div class="menu__col">
+        <h3 class="menu__title">Saltimbocca <em>a Puccia</em></h3>
+        <ul class="menu__list">
+          <li><span class="dish">Saltimbocca 01</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Porchetta, formaggio fuso, insalata, salsa cheddar, funghetti</p></li>
+          <li><span class="dish">Saltimbocca 02</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Cotto, tonno, maionese, rughetta</p></li>
+          <li><span class="dish">Saltimbocca 03</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Carrè di suino, spalmabile, pomodoro, rughetta</p></li>
+          <li><span class="dish">Saltimbocca 04</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Tonno, salame piccante, salsa pepe nero, mozzarella</p></li>
+          <li><span class="dish">Saltimbocca 05</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Fesa di tacchino, svizzero, pomodori, insalata</p></li>
+        </ul>
+      </div>
+
+      <!-- BAGUETTE -->
+      <div class="menu__col">
+        <h3 class="menu__title">Baguette</h3>
+        <ul class="menu__list">
+          <li><span class="dish">Baguette 01</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Crudo, mozzarella, salsa cheddar, rughetta</p></li>
+          <li><span class="dish">Baguette 02</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Tonno, provola, pomodoro, rughetta</p></li>
+          <li><span class="dish">Baguette 03</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Salame dolce, filato, rughetta, funghetti</p></li>
+          <li><span class="dish">Baguette 04</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Cotto, mozzarella, maionese, pomodoro</p></li>
+        </ul>
+      </div>
+
+      <!-- SANDWICH -->
+      <div class="menu__col">
+        <h3 class="menu__title">Sandwich <span data-i18n="menu.special">special grill</span></h3>
+        <ul class="menu__list">
+          <li><span class="dish">Sandwich 01</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Hamburger 150g, cheddar, salsa pepe, rughetta, pomodoro</p></li>
+          <li><span class="dish">Sandwich 02</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Hamburger 150g, cheddar, insalata, salsa rosa</p></li>
+          <li><span class="dish">Sandwich 03</span><span class="dots"></span><span class="price">€ 5,00</span>
+            <p class="desc">Cotoletta di pollo, maionese, insalata, pomodoro</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="menu__cover"><span data-i18n="menu.cover">Coperto</span> <strong>€ 1,00</strong></p>
+  </div>
+</section>
+
+<!-- ============ DRINKS ============ -->
+<section id="drinks" class="drinks section section--dark">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow" data-i18n="drinks.eyebrow">La Carta</p>
+      <h2 class="h2" data-i18n="drinks.title">Drinks &amp; Vini</h2>
+      <p class="section__sub" data-i18n="drinks.sub">Classici internazionali, signature cocktail e una selezione di etichette pugliesi.</p>
+    </header>
+
+    <div class="drinks__grid">
+      <!-- COCKTAILS -->
+      <div class="drinks__col">
+        <h3 class="menu__title">Cocktail</h3>
+        <ul class="menu__list menu__list--short">
+          <li><span class="dish" data-i18n="drinks.analcolico">Cocktail analcolico</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Long drink</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Long drink premium</span><span class="dots"></span><span class="price">€ 8,00</span></li>
+          <li><span class="dish">Spritz</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Moscow Mule</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Negroni</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Negroni Sbagliato</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Caipiroska</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Boulevardier</span><span class="dots"></span><span class="price">€ 7,00</span></li>
+          <li><span class="dish">Manhattan</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Piña Colada</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Sex on the Beach</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Cuba Libre</span><span class="dots"></span><span class="price">€ 7,00</span></li>
+          <li><span class="dish">Espresso Martini</span><span class="dots"></span><span class="price">€ 6,00</span></li>
+          <li><span class="dish">Margarita</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Tequila Sunrise</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Gin Fizz</span><span class="dots"></span><span class="price">€ 6,00</span></li>
+          <li><span class="dish">Daiquiri</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Whisky Sour</span><span class="dots"></span><span class="price">€ 6,00</span></li>
+          <li><span class="dish">Mojito</span><span class="dots"></span><span class="price">€ 6,00</span></li>
+          <li><span class="dish">Cosmopolitan</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Americano</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Dark 'n' Stormy</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Paloma</span><span class="dots"></span><span class="price">€ 7,00</span></li>
+          <li><span class="dish">Bloody Mary</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+          <li><span class="dish">Caipirinha</span><span class="dots"></span><span class="price">€ 5,00</span></li>
+        </ul>
+      </div>
+
+      <!-- WINES -->
+      <div class="drinks__col">
+        <h3 class="menu__title">Vini &amp; <em>Bollicine</em></h3>
+
+        <h4 class="menu__sub" data-i18n="drinks.rosati">Vini Rosati</h4>
+        <ul class="menu__list menu__list--wine">
+          <li><span>Calafuria</span><span class="dots"></span><span class="price">€ 20,00</span></li>
+          <li><span>Five Roses</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Pungirosa</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Cantele</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+        </ul>
+
+        <h4 class="menu__sub" data-i18n="drinks.bianchi">Vini Bianchi</h4>
+        <ul class="menu__list menu__list--wine">
+          <li><span>Kreos</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Tormaresca Chardonnay</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Teresamanara</span><span class="dots"></span><span class="price">€ 22,00</span></li>
+          <li><span>Cantele Chardonnay / Verdeca</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Heos</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+        </ul>
+
+        <h4 class="menu__sub" data-i18n="drinks.rossi">Vini Rossi</h4>
+        <ul class="menu__list menu__list--wine">
+          <li><span>Cantele Doc Riserva</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Cantele Primitivo</span><span class="dots"></span><span class="price">€ 16,00</span></li>
+          <li><span>Cantele Negroamaro</span><span class="dots"></span><span class="price">€ 16,00</span></li>
+          <li><span>Neprica Negroamaro / Primitivo</span><span class="dots"></span><span class="price">€ 16,00</span></li>
+          <li><span>Orion</span><span class="dots"></span><span class="price">€ 20,00</span></li>
+          <li><span>Passamante</span><span class="dots"></span><span class="price">€ 20,00</span></li>
+          <li><span>Amativo</span><span class="dots"></span><span class="price">€ 25,00</span></li>
+          <li><span>Teresamanara Negroamaro</span><span class="dots"></span><span class="price">€ 22,00</span></li>
+        </ul>
+
+        <h4 class="menu__sub">Bollicine</h4>
+        <ul class="menu__list menu__list--wine">
+          <li><span>Prosecco DOC</span><span class="dots"></span><span class="price">€ 15,00</span></li>
+          <li><span>Prosecco DOCG</span><span class="dots"></span><span class="price">€ 18,00</span></li>
+          <li><span>Franciacorta Ferghettina</span><span class="dots"></span><span class="price">€ 45,00</span></li>
+          <li><span>Franciacorta Contadi Castaldi</span><span class="dots"></span><span class="price">€ 35,00</span></li>
+          <li><span>Champagne</span><span class="dots"></span><span class="price">€ 80,00</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="gallery" class="gallery section section--dark">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow" data-i18n="gallery.eyebrow">Atmosfera</p>
+      <h2 class="h2" data-i18n="gallery.title">Gallery</h2>
+    </header>
+
+    <div class="gallery__grid gallery__grid--trio">
+      <figure><img src="images/lounge.jpg" alt="Garden Café sala interna" /></figure>
+      <figure><img src="images/garden.jpg" alt="Giardino con palme" /></figure>
+      <figure><img src="images/bancone.jpg" alt="Garden Café bancone" /></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact section">
+  <div class="container grid-2">
+    <div>
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contatti</p>
+      <h2 class="h2" data-i18n="contact.title">Vieni a trovarci</h2>
+      <p data-i18n="contact.p1">Siamo a Novoli, in provincia di Lecce. Prenota un tavolo o passa a salutarci.</p>
+
+      <ul class="contact__list">
+        <li>
+          <span class="contact__label" data-i18n="contact.address">Indirizzo</span>
+          <span>Novoli (LE), Puglia — Italia</span>
+        </li>
+        <li>
+          <span class="contact__label" data-i18n="contact.phone">Telefono</span>
+          <a href="tel:+393293861483">+39 329 386 1483</a>
+        </li>
+        <li>
+          <span class="contact__label" data-i18n="contact.hours">Orari</span>
+          <span data-i18n="contact.hoursValue">Lun–Dom · 07:00 – 00:00</span>
+        </li>
+      </ul>
+
+      <a href="#reserve" class="btn btn--primary" data-i18n="contact.cta">Prenota ora</a>
+    </div>
+
+    <div class="contact__map">
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=18.0380%2C40.3670%2C18.0780%2C40.3970&amp;layer=mapnik&amp;marker=40.3820%2C18.0580"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mappa Novoli"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVATION ============ -->
+<section id="reserve" class="reserve section section--dark">
+  <div class="container">
+    <header class="section__head">
+      <p class="eyebrow" data-i18n="reserve.eyebrow">Prenotazione</p>
+      <h2 class="h2" data-i18n="reserve.title">Prenota il tuo tavolo</h2>
+      <p class="section__sub" data-i18n="reserve.sub">Compila il modulo: riceveremo la tua richiesta via email e ti confermeremo il prima possibile.</p>
+    </header>
+
+    <form class="reserve__form" id="reserveForm" novalidate>
+      <div class="field">
+        <label for="r-nome" data-i18n="reserve.name">Nome e cognome *</label>
+        <input id="r-nome" name="nome" type="text" required autocomplete="name" />
+      </div>
+      <div class="field">
+        <label for="r-email">Email</label>
+        <input id="r-email" name="email" type="email" autocomplete="email" />
+      </div>
+      <div class="field">
+        <label for="r-telefono" data-i18n="reserve.phone">Telefono</label>
+        <input id="r-telefono" name="telefono" type="tel" autocomplete="tel" />
+      </div>
+      <div class="field">
+        <label for="r-persone" data-i18n="reserve.people">Persone</label>
+        <input id="r-persone" name="persone" type="number" min="1" max="40" value="2" />
+      </div>
+      <div class="field">
+        <label for="r-data" data-i18n="reserve.date">Data *</label>
+        <input id="r-data" name="data" type="date" required />
+      </div>
+      <div class="field">
+        <label for="r-ora" data-i18n="reserve.time">Orario *</label>
+        <input id="r-ora" name="ora" type="time" required min="07:00" max="23:45" step="900" />
+      </div>
+      <div class="field field--full">
+        <label for="r-note" data-i18n="reserve.notes">Note (allergie, occasioni, richieste speciali)</label>
+        <textarea id="r-note" name="note" rows="3"></textarea>
+      </div>
+
+      <div class="field field--full reserve__submit">
+        <button type="submit" class="btn btn--primary" data-i18n="reserve.cta">Conferma prenotazione</button>
+        <p class="reserve__status" id="reserveStatus" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="nav__logo-mark">G</span>
+      <div>
+        <strong>Garden Café</strong>
+        <em>lounge bar · food · aperitivo</em>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Garden Café — Novoli (LE). <span data-i18n="footer.rights">Tutti i diritti riservati.</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
